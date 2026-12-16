@@ -16,7 +16,7 @@ param(
     # Só o pacote portátil (modo real em console e atalhos iniciar/encerrar).
     [switch]$PortableOnly,
     [int]$TimeoutMinutes = 45,
-    [string]$ReportsRoot = 'C:\Codes\relatorios\bytehalt\sandbox'
+    [string]$ReportsRoot = 'E:\Codes\relatorios\bytehalt\sandbox'
 )
 
 # Executa a bateria de testes do ByteHalt no Windows Sandbox descartável e sem rede.

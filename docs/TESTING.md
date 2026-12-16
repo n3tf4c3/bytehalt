@@ -47,7 +47,7 @@ Start-Process .\sandbox\ByteHalt-Test.wsb
 
 ### Exportação controlada
 
-Com `-ExportResults`, `Invoke-SandboxTests.ps1` cria `C:\Codes\relatorios\bytehalt\sandbox\<rodada>\out\`
+Com `-ExportResults`, `Invoke-SandboxTests.ps1` cria `E:\Codes\relatorios\bytehalt\sandbox\<rodada>\out\`
 **nova e vazia** e a mapeia como a única pasta gravável. O Sandbox grava ali `result.json`, logs,
 saída dos testes e capturas, e desliga. O host gera `report.md`. Sem `-ExportResults`, nada sai.
 
