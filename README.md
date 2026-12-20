@@ -8,6 +8,10 @@ exigência de TOTP após 24 horas bloqueado.
 códigos de recuperação e instalador validados no Windows Sandbox e em VM de teste com BitLocker real.
 Executáveis assinados (Certum SimplySign) quando gerados com `-SignThumbprint`; assinados, passam pelo Smart App Control (comprovado no Sandbox). Versão portátil: `scripts\portable\Build-Portable.ps1` (demonstração e modo real sem instalar).
 
+![Tela de Segurança do ByteHalt em modo simulado: senha mestra, autenticador TOTP, códigos de recuperação, regra de 24 horas e aviso transparente de limitação.](docs/imagens/seguranca.png)
+
+*Interface desktop em Rust/GPUI (modo simulado): configuração de senha mestra, TOTP, regra de 24 horas e aviso explícito das limitações em relação ao BitLocker.*
+
 ## Instalação
 
 `scripts\release\Build-Installer.ps1` gera `artifacts\installer\ByteHalt-Setup-<versão>.exe`. Execute-o
@@ -56,3 +60,7 @@ Executar o serviço e a interface deve ser feito no Windows Sandbox (`docs/TESTI
 
 Toolchain: Rust 1.98 (edition 2024), MSVC, CRT estático. GPUI fixado na mesma revisão do termIAX e
 do NetLane.
+
+## Licença
+
+[MIT](LICENSE)
